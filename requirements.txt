@@ -1,0 +1,13 @@
+# Execução local (análise, anomalias, Azure, painel)
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+requests>=2.31
+streamlit>=1.32
+plotly>=5.20
+pytest>=8.0
+reportlab>=4.0
+matplotlib>=3.8
+
+# Extração de pose/objetos do vídeo roda no Colab (notebooks/fase4_video_colab.ipynb):
+# mediapipe, ultralytics (YOLOv8), opencv-python — instalados lá pelo próprio notebook.
