@@ -35,7 +35,7 @@ GRAF = SAIDA / "graficos"
 PDF = SAIDA / "relatorio_tech_challenge_fase4.pdf"
 
 LINK_REPOSITORIO = "https://github.com/MateusD12/tech-challenge-fase4-monitoramento-multimodal"
-LINK_VIDEO = "(inserir link do vídeo após o upload)"
+LINK_VIDEO = "https://www.youtube.com/watch?v=l9eAjZffmy0"
 
 # ---------- paleta (mesma identidade do relatório da Fase 3) ----------
 AZUL, AZUL_CLARO, LARANJA = colors.HexColor("#1E3A5F"), colors.HexColor("#E8EEF4"), colors.HexColor("#F97316")

@@ -15,7 +15,7 @@ Projeto da Pós Tech FIAP (IA para Devs). O sistema monitora pacientes internado
 ## Entregáveis
 
 - **Relatório técnico:** [`relatorio/relatorio_tech_challenge_fase4.pdf`](relatorio/relatorio_tech_challenge_fase4.pdf)
-- **Vídeo de demonstração:** _(link a inserir)_
+- **Vídeo de demonstração:** https://www.youtube.com/watch?v=l9eAjZffmy0
 - **Arquitetura detalhada:** [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md)
 
 ## Fluxo
