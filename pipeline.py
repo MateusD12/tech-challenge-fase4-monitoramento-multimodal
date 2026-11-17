@@ -107,7 +107,9 @@ def main():
     config.garantir_pastas()
     todos, detalhes = [], {}
     for pid in ds.PACIENTES:
+        print(f"Analisando {pid} (vídeo, áudio via Azure, sinais vitais, prescrições, movimentação)...", flush=True)
         resultado, alertas = processar_paciente(pid)
+        print(f"  {pid}: {len(alertas)} alerta(s) gerado(s)", flush=True)
         detalhes[pid] = resultado
         todos += alertas
 
